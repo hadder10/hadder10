@@ -1,4 +1,4 @@
-# Egor Ilyakov
+# Yegor Ilyakov (or Hadder)
 
 ML / Computer Vision / Federated Learning developer focused on image analysis, model training, privacy-preserving machine learning and deployment automation.
 
